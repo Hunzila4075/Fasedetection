@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#BB86FC</color>
+    <color name="primary_dark">#3700B3</color>
+    <color name="accent">#03DAC6</color>
+    <color name="background">#0A0A0A</color>
+    <color name="neon_purple">#BB86FC</color>
+    <color name="happy_green">#00FF41</color>
+    <color name="sad_blue">#00D2FF</color>
+    <color name="angry_red">#FF3131</color>
+    <color name="bg_dark">#0A0A0A</color>
+</resources>

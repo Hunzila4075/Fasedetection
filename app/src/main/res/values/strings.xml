@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Face detection</string>
+    <string name="status_scanning">SCANNING...</string>
+    <string name="status_feeling">FEELING: %1$s</string>
+</resources>
